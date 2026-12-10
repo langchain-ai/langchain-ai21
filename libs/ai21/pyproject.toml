@@ -21,8 +21,8 @@ disallow_untyped_defs = "True"
 [tool.poetry.dependencies]
 python = ">=3.11,<4.0"
 fsspec = ">=2026.6.0"
-langgraph-sdk = ">=0.4.4"
-langchain-core = ">=1.4.0,<2"
+langgraph-sdk = ">=0.4.16"
+langchain-core = ">=1.9.4,<2"
 ai21 = ">=3.3.0"
 # CVE-2025-43859: h11 < 0.16.0 accepts malformed Chunked-Encoding bodies (critical).
 # Transitive via httpx -> httpcore. Remove once httpcore bumps its floor.
@@ -39,9 +39,6 @@ requests = ">=2.32.4"
 # GHSA-2fvf-r6wq-7hqg / GHSA-765m-fmrp-9pjw: filelock vulnerabilities.
 # Transitive via virtualenv/huggingface-hub.
 filelock = ">=4.2.4"
-# GHSA-grjc-gq5x-g595: orjson unlimited recursion for deeply nested JSON (medium).
-# Transitive via langgraph/langsmith. Remove once parents bump their floor to > 3.11.4.
-orjson = ">=3.11.5"
 typing-extensions = ">=4.13.0"
 
 [tool.ruff.lint]
