@@ -39,6 +39,9 @@ requests = ">=2.32.4"
 # GHSA-2fvf-r6wq-7hqg / GHSA-765m-fmrp-9pjw: filelock vulnerabilities.
 # Transitive via virtualenv/huggingface-hub.
 filelock = ">=4.2.4"
+# CVE-2026-84382 / CVE-2026-84379 / CVE-2026-84380: httpx2 decompression amplification and header injection (high).
+# Transitive via ai21. Remove once ai21 bumps its floor to >= 2.12.0.
+httpx2 = ">=2.12.0"
 typing-extensions = ">=4.13.0"
 
 [tool.ruff.lint]
